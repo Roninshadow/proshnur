@@ -1,0 +1,43 @@
+@use 'variables' as *;
+
+.reviews {
+	padding: 80px 0;
+	.container {
+		.reviews__title {
+			@include h2;
+			text-transform: uppercase;
+		}
+		.swiper {
+			padding-top: 50px;
+      position: relative;
+				overflow: hidden;
+			.swiper-wrapper.reviews__cards {
+				display: flex;
+			}
+			svg {
+				use {
+				}
+			}
+			svg {
+				use {
+				}
+			}
+		}
+		.btn-container {
+			text-align: center;
+      margin-top: 50px;
+			.reviews__btn {
+        @include main-btn;
+				@media (max-width: 480px) {
+					width: 100%;
+				}
+				&:hover {
+				}
+				&:active {
+				}
+				&:focus {
+				}
+			}
+		}
+	}
+}

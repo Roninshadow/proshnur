@@ -1,0 +1,51 @@
+@use 'variables' as *;
+
+.catalogHome {
+	padding: 80px 0;
+	background: $white;
+	.container {
+		.catalogHome__title {
+			@include h2;
+			text-transform: uppercase;
+		}
+		.catalogHome__tabs {
+			display: flex;
+			gap: 10px;
+			margin-top: 20px;
+			.catalogHome__tab {
+				padding: 15px 25px;
+				border-radius: 10px;
+				background: $bg;
+			}
+			.catalogHome__tab.active {
+				background: $main90;
+				color: $white;
+			}
+		}
+		.swiper {
+			margin-top: 50px;
+			position: relative;
+			overflow: hidden;
+
+			.swiper-wrapper {
+				display: flex;
+			}
+		}
+		.btn-container {
+			text-align: center;
+			margin-top: 50px;
+			.catalogHome__btn {
+				@include main-btn;
+				@media (max-width: 480px) {
+					width: 100%;
+				}
+				&:hover {
+				}
+				&:active {
+				}
+				&:focus {
+				}
+			}
+		}
+	}
+}

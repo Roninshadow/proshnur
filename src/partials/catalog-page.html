@@ -1,0 +1,54 @@
+<section class="catalog">
+	<div class="container">
+		<ul class="breadcrumbs">
+			<li class="breadcrumb">Главная</li>
+			<li class="breadcrumb">Каталог</li>
+		</ul>
+		<div class="catalog__wrapper">
+			<form action="" class="catalog__filters">
+				<p class="catalog__filters-title">Фильтр</p>
+				<ul class="catalog__filters-list hidden-filters">
+					<div class="catalog__filters-title">
+						<p class="catalog__filters-text">Тип изделия</p>
+						<img src="assets/images/Stroke.svg" alt="" class="catalog__filters-arrow" />
+					</div>
+					<li class="catalog__filters-item">
+						<input type="checkbox" class="catalog__filters-input" id="checkbox-1" value=".Toyota" />
+						<label for="checkbox-1" class="catalog__filters-label">Гамаковый шнур</label>
+					</li>
+					<li class="catalog__filters-item">
+						<input type="checkbox" class="catalog__filters-input" id="checkbox-2" value=".Lexus" />
+						<label for="checkbox-2" class="catalog__filters-label">Кольца</label>
+					</li>
+					<li class="catalog__filters-item">
+						<input type="checkbox" class="catalog__filters-input" id="checkbox-3" value=".Lexus" />
+						<label for="checkbox-3" class="catalog__filters-label">Комплект</label>
+					</li>
+				</ul>
+				<ul class="catalog__filters-list hidden-filters">
+					<div class="catalog__filters-title">
+						<p class="catalog__filters-text">Цвет</p>
+						<img src="assets/images/Stroke.svg" alt="" class="catalog__filters-arrow" />
+					</div>
+					<li class="catalog__filters-item">
+						<input type="checkbox" class="catalog__filters-input" id="checkbox-4" value="." />
+						<label for="checkbox-4" class="catalog__filters-label">Черный</label>
+					</li>
+					<li class="catalog__filters-item">
+						<input type="checkbox" class="catalog__filters-input" id="checkbox-5" value="." />
+						<label for="checkbox-5" class="catalog__filters-label">Натуральный</label>
+					</li>
+					<li class="catalog__filters-item">
+						<input type="checkbox" class="catalog__filters-input" id="checkbox-6" value="." />
+						<label for="checkbox-6" class="catalog__filters-label">Цветной</label>
+					</li>
+				</ul>
+				<div class="catalog__filter-buttons">
+					<button class="catalog__filter-apply">Применить</button>
+					<button class="catalog__filter-reset">Сбросить фильтр</button>
+				</div>
+			</form>
+			<div class="catalog__cards">{{> card }} {{> card }} {{> card }} {{> card }} {{> card }} {{> card }} {{> card }} {{> card }} {{> card }}</div>
+		</div>
+	</div>
+</section>

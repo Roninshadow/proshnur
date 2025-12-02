@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<link rel="stylesheet" href="assets/css/style.min.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+		<!-- Useful meta tags -->
+		<meta http-equiv="x-ua-compatible" content="ie=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+		<meta name="robots" content="index, follow" />
+		<meta name="google" content="notranslate" />
+		<meta name="format-detection" content="telephone=no" />
+		<meta name="description" content="" />
+		<title>Страница продукта</title>
+	</head>
+	<body>
+		 <header class="header">
+	<div class="container">
+		<img src="../assets/images/logo.png" alt="" class="header__logo" />
+		<ul class="header__navList">
+			<li class="header__navItem"><a href="">Главная</a></li>
+			<li class="header__navItem"><a href="">Каталог</a></li>
+			<li class="header__navItem"><a href="">Портфолио</a></li>
+			<li class="header__navItem"><a href="">Отзывы</a></li>
+			<li class="header__navItem"><a href="">О нас</a></li>
+		</ul>
+		<ul class="header__contacts">
+			<li class="header__contacts-item">
+				<a href="mailto:proshnyr@gmail.com" class="header__contacts-link">proshnyr@gmail.com</a>
+				<p class="header__contacts-text">электронная почта</p>
+			</li>
+			<li class="header__contacts-item">
+				<a href="tel:+79189475320" class="header__contacts-link">+7 (918)-947-53-20</a>
+				<p class="header__contacts-text">рабочий номер</p>
+			</li>
+			<svg width="40" height="40">
+				<use xlink:href="assets/svg/sprite.svg#icon-vk"></use>
+			</svg>
+		</ul>
+		<div class="header__buttons">
+			<button class="header__contacts-btn calcBtn">Получить расчет
+				<span class="desktop">стоимости</span>
+			</button>
+			<svg class="burger-btn" width="35" height="22" viewBox="0 0 35 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path
+					d="M33.4783 9.83301H1.52172C0.681288 9.83301 0 10.5046 0 11.333C0 12.1614 0.681288 12.833 1.52172 12.833H33.4783C34.3187 12.833 35 12.1614 35 11.333C35.0001 10.5046 34.3187 9.83301 33.4783 9.83301Z"
+					fill="#D75C61" />
+				<path
+					d="M1.52172 3.83301H33.4783C34.3187 3.83301 35 3.16144 35 2.33301C35 1.50457 34.3187 0.833008 33.4783 0.833008H1.52172C0.681288 0.833008 0 1.50457 0 2.33301C0 3.16144 0.681288 3.83301 1.52172 3.83301Z"
+					fill="#D75C61" />
+				<path
+					d="M33.4783 18.9272H1.52172C0.681288 18.9272 0 19.5989 0 20.4273C0 21.2557 0.681288 21.9272 1.52172 21.9272H33.4783C34.3187 21.9272 35 21.2557 35 20.4273C35.0001 19.5989 34.3187 18.9272 33.4783 18.9272Z"
+					fill="#D75C61" />
+			</svg>
+		</div>
+	</div>
+	<dialog class="burger">
+		<div class="burger-wrapper">
+			<svg class="cross" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path d="M6 6C10.6863 10.6863 13.3137 13.3137 18 18M6 18C10.6863 13.3137 13.3137 10.6863 18 6" stroke="#161618" stroke-linecap="round" />
+			</svg>
+			<ul class="burger_nav">
+				<li class="burger__navItem"><a href="">Главная</a></li>
+				<li class="burger__navItem"><a href="">Каталог</a></li>
+				<li class="burger__navItem"><a href="">Портфолио</a></li>
+				<li class="burger__navItem"><a href="">Отзывы</a></li>
+				<li class="burger__navItem"><a href="">О нас</a></li>
+			</ul>
+			<ul class="burger__contacts">
+				<li class="burger__contacts-item">
+					<a href="mailto:proshnyr@gmail.com" class="burger__contacts-link">proshnyr@gmail.com</a>
+					<p class="burger__contacts-text">электронная почта</p>
+				</li>
+				<li class="burger__contacts-item">
+					<a href="tel:+79189475320" class="burger__contacts-link">+7 (918)-947-53-20</a>
+					<p class="burger__contacts-text">рабочий номер</p>
+				</li>
+			</ul>
+			<svg width="40" height="40">
+				<use xlink:href="assets/svg/sprite.svg#icon-vk"></use>
+			</svg>
+		</div>
+	</dialog>
+</header>
+ <section class="single">
+	<div class="container">
+		<ul class="breadcrumbs">
+			<li class="breadcrumb">Главная</li>
+			<li class="breadcrumb">Каталог</li>
+			<li class="breadcrumb">Страница товара</li>
+		</ul>
+		<div class="single-wrapper">
+			<div class="single__images">
+				<img src="../assets/images/single.jpg" alt="" class="single__images-main" />
+				<div class="single__images-mini-container">
+					<img src="../assets/images/single.jpg" alt="" class="single__images-mini" />
+					<img src="../assets/images/single.jpg" alt="" class="single__images-mini" />
+					<img src="../assets/images/single.jpg" alt="" class="single__images-mini" />
+				</div>
+			</div>
+			<div class="single__content">
+				<p class="single__title">Наименование ткани и размер самое ткани</p>
+				<p class="single__price">4 500 руб. <span>за 100м</span></p>
+				<div class="single__buttons">
+					<div class="single__buttons-wrapper">
+						<button class="single__buttons-buy">Купить сейчас</button>
+						<button class="single__buttons-basket">
+							<svg width="19" height="19">
+								<use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+							</svg>
+						</button>
+					</div>
+					<button class="single__button-manager">Уточнить у менеджера</button>
+				</div>
+				<div class="single__table-container">
+					<p class="single__table-title">Характеристики</p>
+					<table class="single__table">
+						<tr>
+							<td class="name">Тип изделия</td>
+							<td class="value">шнур</td>
+						</tr>
+						<tr>
+							<td class="name">Цвет</td>
+							<td class="value">черный</td>
+						</tr>
+					</table>
+				</div>
+				<div class="single__description-container">
+					<p class="single__description-title">Описание</p>
+					<p class="single__description-text">
+						Средство предназначено для гигиенической обработки рук, обеззараживания перчаток, санитарной обработки кожных покровов и дезинфекции небольших поверхностей. Уничтожает бактерии, вирусы
+						(гепатиты, коронавирусы), грибы рода Candida.
+					</p>
+					<button class="single__description-btn">Читать далее</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+ <section class="recomended">
+	<div class="container">
+		<h2 class="recomended__title">Сопутствующие товары</h2>
+		<div class="swiper">
+			<div class="swiper-list"><div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div></div>
+			<div class="swiper-button-next">
+				<svg width="40" height="40">
+					<use xlink:href="assets/svg/sprite.svg#icon-arrow-right"></use>
+				</svg>
+			</div>
+			<div class="swiper-button-prev">
+				<svg width="40" height="40">
+					<use xlink:href="assets/svg/sprite.svg#icon-arrow-left"></use>
+				</svg>
+			</div>
+		</div>
+	</div>
+</section>
+
+ <dialog class="calc-popUp popUp">
+	<div class="popUp-wrapper">
+		<svg class="cross" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path d="M6 6C10.6863 10.6863 13.3137 13.3137 18 18M6 18C10.6863 13.3137 13.3137 10.6863 18 6" stroke="#161618" stroke-linecap="round" />
+		</svg>
+		<p class="popUp__title">Укажите, куда отправить расчет</p>
+		<p class="popUp__subtitle">Наш специалист пришлет точную стоимость и свяжется с вами для уточнения деталей</p>
+		<form action="" class="popUp__form">
+			<input type="text" class="popUp__form-input" />
+			<input type="text" class="popUp__form-input" />
+			<p class="popUp__form-text">Способ связи:</p>
+			<ul class="popUp__form-socials">
+				<li class="popUp__form-social">
+					<input type="checkbox" class="popUp__form-social-input" id="Telegram" value=".Lexus" />
+					<label for="Telegram" class="popUp__form-social-label">Telegram</label>
+				</li>
+				<li class="popUp__form-social">
+					<input type="checkbox" class="popUp__form-social-input" id="WhatsApp" value=".Lexus" />
+					<label for="WhatsApp" class="popUp__form-social-label">WhatsApp</label>
+				</li>
+			</ul>
+			<button class="popUp__form-btn endBtn">Получить расчет стоимости</button>
+			<p class="popUp__form-subtext">Нажимая кнопку “Заказать звонок” я соглашаюсь с политикой обработки персональных данных</p>
+			<input type="hidden" name="distance">
+			<input type="hidden" name="color">
+		</form>
+	</div>
+</dialog>
+<dialog class="popUp-thank popUp">
+	<div class="popUp-wrapper">
+		<svg class="cross" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path d="M6 6C10.6863 10.6863 13.3137 13.3137 18 18M6 18C10.6863 13.3137 13.3137 10.6863 18 6" stroke="#161618" stroke-linecap="round" />
+		</svg>
+		<p class="popUp__title">Спасибо за обращение!</p>
+		<p class="popUp__subtitle">Перезвоним в течении 15 минут</p>
+		<button class="popUp__form-btn">На главную</button>
+	</div>
+</dialog>
+<dialog class="question-popUp popUp">
+	<div class="popUp-wrapper">
+		<svg class="cross" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path d="M6 6C10.6863 10.6863 13.3137 13.3137 18 18M6 18C10.6863 13.3137 13.3137 10.6863 18 6" stroke="#161618" stroke-linecap="round" />
+		</svg>
+		<p class="popUp__title">Задайте вопрос, ответим в течении 15 минут</p>
+		<form class="popUp__form">
+			<input type="text" class="popUp__form-input" />
+			<input type="text" class="popUp__form-input" />
+			<textarea class="popUp__form-input" name="" id=""></textarea>
+			<button class="popUp__form-btn endBtn">Уточнить у менеджера</button>
+		</form>
+		<p class="popUp__form-subtext">Нажимая кнопку “Заказать звонок” я соглашаюсь с политикой обработки персональных данных</p>
+	</div>
+</dialog>
+  <footer class="footer">
+  <div class="container">
+    <div class="footer__logo">
+      <img src="../../assets/images/logo-footer.png" alt="" class="footer__logo-image">
+      <p class="footer__logo-subLogo">2025 © Все права защищены</p>
+    </div>
+    <ul class="footer__navList">
+      <li class="footer__navItem"><a href="">Главная</a></li>
+      <li class="footer__navItem"><a href="">Каталог</a></li>
+      <li class="footer__navItem"><a href="">Портфолио</a></li>
+      <li class="footer__navItem"><a href="">Отзывы</a></li>
+      <li class="footer__navItem"><a href="">О нас</a></li>
+      <li class="footer__navItem"><a href="">Политика конфиденциальности</a></li>
+    </ul>
+     <ul class="footer__contacts">
+      <li class="footer__contacts-item">
+        <a href="mailto:proshnyr@gmail.com" class="footer__contacts-link">proshnyr@gmail.com</a>
+        <p class="footer__contacts-text">электронная почта</p>
+      </li>
+      <li class="footer__contacts-item">
+        <a href="tel:+79189475320" class="footer__contacts-link">+7 (918)-947-53-20</a>
+        <p class="footer__contacts-text">рабочий номер</p>
+      </li>
+      <button class="footer__contacts-btn calcBtn">Получить расчет стоимости</button>
+      <svg width="40" height="40">
+        <use xlink:href="assets/svg/sprite.svg#icon-vk"></use>
+      </svg>
+    </ul>
+  </div>
+</footer>
+		<script src="assets/js/app.js"></script>
+	</body>
+</html>

@@ -1,0 +1,107 @@
+$black: #0d0d0d;
+$white: #fff;
+$gray-txt: #969fa8;
+$gray-line: #f2f3f7;
+$gray3: #8e8f93;
+$gray: #969fa8;
+$bg: #f2f2f2;
+$main10: rgba(217, 94, 99, 0.2);
+$main90: rgba(#d75c61, 0.9);
+$main: #d75c61;
+$yellow: #fc0;
+$green: #046d53;
+$green10: rgba(4, 109, 83, 0.1);
+$red: #f93232;
+
+@mixin robo-16 {
+	font-size: 16px;
+	font-weight: 400;
+	font-family: "Roboto", sans-serif;
+}
+
+@mixin h1 {
+	font-size: 34px;
+	font-weight: 600;
+}
+
+@mixin h2 {
+	font-size: 28px;
+	font-weight: 600;
+}
+
+@mixin title-22 {
+	font-size: 24px;
+	font-weight: 600;
+}
+
+@mixin med-16 {
+	font-size: 16px;
+	font-weight: 500;
+}
+
+@mixin reg-16 {
+	font-size: 16px;
+	font-weight: 400;
+}
+
+@mixin reg-14 {
+	font-weight: 400;
+	font-size: 14px;
+}
+
+@mixin reg-12 {
+	font-size: 12px;
+	font-weight: 400;
+}
+
+@mixin reg_q-12 {
+	font-size: 12px;
+	font-weight: 400;
+	line-height: 21px;
+	letter-spacing: 0.8px;
+}
+
+@mixin regular-14 {
+	font-size: 14px;
+	font-weight: 400;
+	font-family: 'Rubik', sans-serif;
+}
+
+@mixin medium-14 {
+	font-size: 14px;
+	font-weight: 500;
+	font-family: 'Rubik', sans-serif;
+}
+
+@mixin medium-16 {
+	font-size: 16px;
+	font-weight: 500;
+	font-family: 'Rubik', sans-serif;
+}
+
+@mixin main-btn {
+	padding: 15px 20px;
+	color: $white;
+	background: $main90;
+	border-radius: 8px;
+	@include med-16;  
+	transition: .2s;
+	&:hover {
+		background: $main;
+	}
+}
+@mixin white-btn {
+	@include med-16;
+	padding: 15px 20px;
+	color: $main90;
+	background: $white;
+	border-radius: 8px;
+}
+
+@mixin input {
+	padding: 16px 14px;
+	background: $bg;
+	color: $gray-txt;
+	@include reg-14;
+	border-radius: 6px;
+}

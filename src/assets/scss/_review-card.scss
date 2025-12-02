@@ -1,0 +1,37 @@
+@use 'variables' as *;
+
+.review__card.swiper-slide {
+  padding: 20px 15px;
+  min-width: 300px;
+  background: $white;
+	.review__card-top {
+    display: flex;
+    justify-content: space-between;
+		.review__card-top-clientInfo {
+      display: flex;
+      gap: 10px;
+			.review__card-top-clientInfo-avatar {
+        width: 45px;
+        height: 45px;
+        border-radius: 100px;
+			}
+			.review__card-top-clientInfo-info {
+			}
+			.review__card-top-clientInfo-date {
+        @include reg_q-12;
+        color: $gray-txt;
+			}
+			.review__card-top-clientInfo-name {
+        @include reg-14;
+			}
+		}
+		.review__card-top-ratting {
+      display: flex;
+      gap: 2px;
+		}
+	}
+	.review__card-text {
+    @include regular-14;
+    margin-top: 30px;
+	}
+}

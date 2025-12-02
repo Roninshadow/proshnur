@@ -1,0 +1,152 @@
+@use 'variables' as *;
+
+.single {
+	padding-top: 70px;
+	.container {
+		.single-wrapper {
+			display: flex;
+			gap: 20px;
+			align-items: start;
+			.single__images {
+				max-width: 100%; /* или убери max-width вовсе */
+				width: 100%;
+				display: flex;
+				flex-direction: column;
+				gap: 10px;
+				max-width: 580px;
+
+				.single__images-main {
+					width: 100%;
+					height: auto; /* или фиксированную высоту, если нужно */
+					object-fit: cover;
+					border-radius: 10px;
+				}
+				.single__images-mini-container {
+					display: flex;
+					width: 100%;
+					gap: 10px;
+					.single__images-mini {
+						object-fit: contain;
+						max-width: calc((100% - 10px * 2) / 3);
+						border-radius: 8px;
+					}
+				}
+			}
+			.single__content {
+				display: flex;
+				flex-direction: column;
+				align-items: start;
+				gap: 20px;
+				width: 100%;
+				.single__title {
+					@include title-22;
+				}
+				.single__price {
+					@include reg-14;
+					color: $gray;
+					span {
+						@include regular-14;
+						color: $black;
+					}
+				}
+				.single__buttons {
+					display: flex;
+					flex-direction: column;
+					align-items: start;
+					gap: 20px;
+					.single__buttons-wrapper {
+						display: flex;
+						gap: 10px;
+						.single__buttons-buy {
+							@include main-btn;
+							&:hover {
+							}
+							&:active {
+							}
+							&:focus {
+							}
+						}
+						.single__buttons-basket {
+							@include main-btn;
+							svg {
+							}
+							&:hover {
+							}
+							&:active {
+							}
+							&:focus {
+							}
+						}
+					}
+					.single__button-manager {
+						@include main-btn;
+
+						&:hover {
+						}
+						&:active {
+						}
+						&:focus {
+						}
+					}
+				}
+				.single__table-container {
+					display: flex;
+					flex-direction: column;
+					gap: 14px;
+					width: 100%;
+					.single__table-title {
+						@include med-16;
+					}
+					.single__table {
+						width: 100%;
+						border-collapse: separate;
+						border-spacing: 0 14px;
+						tr {
+							&:first-child {
+								margin-bottom: 14px;
+							}
+						}
+						td {
+							padding-bottom: 8px;
+							border-bottom: 1px dashed $gray-txt;
+						}
+
+						.name {
+							width: 50%;
+							@include reg-14;
+						}
+
+						.value {
+							width: 50%;
+							@include regular-14;
+							color: $gray-txt;
+						}
+					}
+				}
+				.single__description-container {
+					.single__description-title {
+						@include med-16;
+						margin-bottom: 14px;
+					}
+					.single__description-text {
+						@include reg-14;
+						max-width: 660px;
+						width: 100%;
+					}
+					.single__description-btn {
+						@include reg_q-12;
+						color: $gray-txt;
+						padding-bottom: 2px;
+						border-bottom: 1px dashed $gray-txt;
+						&:hover {
+						}
+						&:active {
+						}
+						&:focus {
+						}
+					}
+				}
+			}
+		}
+	}
+}

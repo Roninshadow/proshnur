@@ -1,0 +1,75 @@
+@use 'variables' as *;
+
+.faq {
+	padding: 80px 0;
+	.container {
+		.faq__title {
+			@include h2;
+			text-transform: uppercase;
+			margin-bottom: 50px;
+		}
+		.faq__list {
+			display: flex;
+			flex-direction: column;
+			gap: 5px;
+			.faq__item.active {
+				.faq__item-question {
+					padding: 20px 30px;
+					background: $white;
+					border-radius: 10px;
+					@include med-16;
+					margin-bottom: 5px;
+					position: relative;
+					&::after {
+						content: '';
+						position: absolute;
+						width: 16px;
+						height: 10px;
+						background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10' fill='none'><path d='M15 1.5L8 8.5L1 1.5' stroke='%23969FA8' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+						background-repeat: no-repeat;
+						background-size: contain;
+						top: 27px;
+						right: 30px;
+						rotate: 180deg;
+					}
+				}
+				.faq__item-answer {
+					padding: 20px 30px;
+					background: $white;
+					border-radius: 10px;
+					@include reg-14;
+					max-height: 500px;
+				}
+			}
+			.faq__item-question {
+				padding: 20px 30px;
+				background: $white;
+				border-radius: 10px;
+				@include med-16;
+				margin-bottom: 5px;
+				position: relative;
+				cursor: pointer;
+
+				&::after {
+					content: '';
+					position: absolute;
+					width: 16px;
+					height: 10px;
+					background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10' fill='none'><path d='M15 1.5L8 8.5L1 1.5' stroke='%23969FA8' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+					background-repeat: no-repeat;
+					background-size: contain;
+					top: 27px;
+					right: 30px;
+				}
+			}
+
+			.faq__item {
+				.faq__item-answer {
+					max-height: 0;
+					overflow: hidden;
+					padding: 0;
+				}
+			}
+		}
+	}
+}

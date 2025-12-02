@@ -1,0 +1,22 @@
+<section class="reviews">
+	<div class="container">
+		<h2 class="reviews__title">О нас говорят</h2>
+		<div class="swiper rewiews_slider">
+			<div class="swiper-wrapper reviews__cards">{{> review-card }} {{> review-card }} {{> review-card }} {{> review-card }} {{> review-card }} {{> review-card }} {{> review-card }}</div>
+			<div class="swiper-button-next">
+				<svg width="40" height="40">
+					<use xlink:href="assets/svg/sprite.svg#icon-arrow-right"></use>
+				</svg>
+			</div>
+			<div class="swiper-button-prev">
+				<svg width="40" height="40">
+					<use xlink:href="assets/svg/sprite.svg#icon-arrow-left"></use>
+				</svg>
+			</div>
+			<div class="swiper-pagination"></div>
+		</div>
+		<div class="btn-container">
+			<button class="reviews__btn">Перейти к отзывам</button>
+		</div>
+	</div>
+</section>

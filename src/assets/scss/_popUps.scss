@@ -1,0 +1,185 @@
+@use 'variables' as *;
+
+.popUp {
+	background: $white;
+	border: none;
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	max-width: 530px;
+  border-radius: 10px;
+	.popUp-wrapper {
+		position: relative;
+		padding: 60px;
+		padding-top: 95px;
+
+		.cross {
+			position: absolute;
+			top: 60px;
+			right: 60px;
+			cursor: pointer;
+		}
+		.popUp__title {
+			@include title-22;
+			font-weight: 500;
+			margin-bottom: 10px;
+		}
+		.popUp__subtitle {
+			@include med-16;
+		}
+		.popUp__form {
+			display: flex;
+			flex-direction: column;
+			gap: 20px;
+			margin-top: 40px;
+			.popUp__form-input {
+				@include input;
+				width: 100%;
+			}
+			.popUp__form-text {
+				@include reg-14;
+			}
+			.popUp__form-socials {
+				display: flex;
+        gap: 30px;
+				.popUp__form-social {
+					.popUp__form-social-input {
+						appearance: none;
+						position: absolute;
+					}
+					.popUp__form-social-label {
+						@include reg-14;
+            color: $gray-txt;
+            padding-left: 28px;
+						cursor: pointer;
+            position: relative;
+						&::before {
+							content: '';
+							display: block;
+							width: 11px;
+							height: 11px;
+							border: 1px solid #046d53;
+							border-radius: 3px;
+							position: absolute;
+							top: 50%;
+              transform: translateY(-50%);
+							left: 10px;
+							z-index: 1;
+						}
+						&::after {
+							content: '';
+							display: block;
+							width: 6px;
+							height: 5px;
+							background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='6' height='5' viewBox='0 0 6 5' fill='none'><path d='M0.924561 2.49997L2.30939 3.88422L5.07789 1.11572' stroke='%23046D53' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+							background-repeat: no-repeat;
+							background-size: contain;
+							position: absolute;
+							top: 50%;
+              transform: translateY(-50%);
+							left: 14px;
+							z-index: 2;
+							opacity: 0;
+						}
+					}
+					.popUp__form-social-input:checked + .popUp__form-social-label::after {
+						opacity: 1;
+					}
+				}
+			}
+			.popUp__form-btn {
+				@include main-btn;
+				&:hover {
+				}
+				&:active {
+				}
+				&:focus {
+				}
+			}
+			.popUp__form-subtext {
+				@include reg-12;
+			}
+		}
+	}
+}
+.calc-popUp.popUp {
+	.popUp-wrapper {
+		.cross {
+			path {
+			}
+		}
+		.popUp__title {
+		}
+		.popUp__subtitle {
+		}
+		.popUp__form {
+			.popUp__form-input {
+			}
+			.popUp__form-text {
+			}
+			.popUp__form-socials {
+			}
+			.popUp__form-btn {
+				&:hover {
+				}
+				&:active {
+				}
+				&:focus {
+				}
+			}
+			.popUp__form-subtext {
+			}
+			.popUp__form-social {
+				#WhatsApp.popUp__form-social-input {
+				}
+				.popUp__form-social-label {
+				}
+			}
+		}
+	}
+}
+.popUp-thank.popUp {
+	.popUp-wrapper {
+		.cross {
+			path {
+			}
+		}
+		.popUp__title {
+		}
+		.popUp__subtitle {
+		}
+		.popUp__form-btn {
+			&:hover {
+			}
+			&:active {
+			}
+			&:focus {
+			}
+		}
+	}
+}
+.question-popUp.popUp {
+	.popUp-wrapper {
+		.cross {
+			path {
+			}
+		}
+		.popUp__title {
+		}
+		.popUp__form {
+			.popUp__form-input {
+			}
+			.popUp__form-btn {
+				&:hover {
+				}
+				&:active {
+				}
+				&:focus {
+				}
+			}
+		}
+		.popUp__form-subtext {
+		}
+	}
+}

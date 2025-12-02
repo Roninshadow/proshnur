@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<link rel="stylesheet" href="assets/css/style.min.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+		<!-- Useful meta tags -->
+		<meta http-equiv="x-ua-compatible" content="ie=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+		<meta name="robots" content="index, follow" />
+		<meta name="google" content="notranslate" />
+		<meta name="format-detection" content="telephone=no" />
+		<meta name="description" content="" />
+		<title>Главная</title>
+	</head>
+	<body>
+		<header class="header">
+	<div class="container">
+		<img src="../assets/images/logo.png" alt="" class="header__logo" />
+		<ul class="header__navList">
+			<li class="header__navItem"><a href="">Главная</a></li>
+			<li class="header__navItem"><a href="">Каталог</a></li>
+			<li class="header__navItem"><a href="">Портфолио</a></li>
+			<li class="header__navItem"><a href="">Отзывы</a></li>
+			<li class="header__navItem"><a href="">О нас</a></li>
+		</ul>
+		<ul class="header__contacts">
+			<li class="header__contacts-item">
+				<a href="mailto:proshnyr@gmail.com" class="header__contacts-link">proshnyr@gmail.com</a>
+				<p class="header__contacts-text">электронная почта</p>
+			</li>
+			<li class="header__contacts-item">
+				<a href="tel:+79189475320" class="header__contacts-link">+7 (918)-947-53-20</a>
+				<p class="header__contacts-text">рабочий номер</p>
+			</li>
+			<svg width="40" height="40">
+				<use xlink:href="assets/svg/sprite.svg#icon-vk"></use>
+			</svg>
+		</ul>
+		<div class="header__buttons">
+			<button class="header__contacts-btn calcBtn">Получить расчет
+				<span class="desktop">стоимости</span>
+			</button>
+			<svg class="burger-btn" width="35" height="22" viewBox="0 0 35 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path
+					d="M33.4783 9.83301H1.52172C0.681288 9.83301 0 10.5046 0 11.333C0 12.1614 0.681288 12.833 1.52172 12.833H33.4783C34.3187 12.833 35 12.1614 35 11.333C35.0001 10.5046 34.3187 9.83301 33.4783 9.83301Z"
+					fill="#D75C61" />
+				<path
+					d="M1.52172 3.83301H33.4783C34.3187 3.83301 35 3.16144 35 2.33301C35 1.50457 34.3187 0.833008 33.4783 0.833008H1.52172C0.681288 0.833008 0 1.50457 0 2.33301C0 3.16144 0.681288 3.83301 1.52172 3.83301Z"
+					fill="#D75C61" />
+				<path
+					d="M33.4783 18.9272H1.52172C0.681288 18.9272 0 19.5989 0 20.4273C0 21.2557 0.681288 21.9272 1.52172 21.9272H33.4783C34.3187 21.9272 35 21.2557 35 20.4273C35.0001 19.5989 34.3187 18.9272 33.4783 18.9272Z"
+					fill="#D75C61" />
+			</svg>
+		</div>
+	</div>
+	<dialog class="burger">
+		<div class="burger-wrapper">
+			<svg class="cross" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path d="M6 6C10.6863 10.6863 13.3137 13.3137 18 18M6 18C10.6863 13.3137 13.3137 10.6863 18 6" stroke="#161618" stroke-linecap="round" />
+			</svg>
+			<ul class="burger_nav">
+				<li class="burger__navItem"><a href="">Главная</a></li>
+				<li class="burger__navItem"><a href="">Каталог</a></li>
+				<li class="burger__navItem"><a href="">Портфолио</a></li>
+				<li class="burger__navItem"><a href="">Отзывы</a></li>
+				<li class="burger__navItem"><a href="">О нас</a></li>
+			</ul>
+			<ul class="burger__contacts">
+				<li class="burger__contacts-item">
+					<a href="mailto:proshnyr@gmail.com" class="burger__contacts-link">proshnyr@gmail.com</a>
+					<p class="burger__contacts-text">электронная почта</p>
+				</li>
+				<li class="burger__contacts-item">
+					<a href="tel:+79189475320" class="burger__contacts-link">+7 (918)-947-53-20</a>
+					<p class="burger__contacts-text">рабочий номер</p>
+				</li>
+			</ul>
+			<svg width="40" height="40">
+				<use xlink:href="assets/svg/sprite.svg#icon-vk"></use>
+			</svg>
+		</div>
+	</dialog>
+</header>
+  <section class="hero">
+	<div class="container">
+		<h1 class="hero__title">Гамаковый шнур<br> с сердечником 5мм <br>с доставкой по России</h1>
+		<p class="hero__subtitle">Рассчитайте стоимость гамакового шнура <br>от 100 м за 2 минуты</p>
+		<form class="hero__form">
+			<div class="hero__form-wrapper">
+				<div class="hero__form-range-block">
+					<div class="hero__form-range">
+						<label for="" class="hero__form-range-label">Сколько нужно гамакового шнура</label>
+						<input id="ropeRange" min="100" max="100000" type="range" class="hero__form-range-input">
+					</div>
+					<p class="hero__form-distance">Вы выбрали: <span>100 м</span> / 100,000 м</p>
+				</div>
+				<div class="hero__form-color-wrapper">
+					<select name="" id="" class="hero__form-color">
+						<option selected hidden disabled value="">Выбрать цвет</option>
+						<option value="">Красный</option>
+						<option value="">Желтый</option>
+						<option value="">Синий</option>
+						<option value="">Белый</option>
+					</select>
+				</div>
+			</div>
+			<button class="hero__form-btn">Получить расчет стоимости</button>
+		</div>
+	</form>
+</section>
+ <section class="pluses">
+  <div class="container">
+    <h2 class="pluses__title">Почему нас выбирают</h2>
+    <ul class="pluses__list">
+      <li class="pluses__item">
+        <p class="pluses__item-name">Продаем от 100 метров</p>
+        <p class="pluses__item-description">Минимальный объем для покупки</p>
+      </li>
+      <li class="pluses__item">
+        <p class="pluses__item-name">Выдерживает до 250 кг</p>
+        <p class="pluses__item-description">Проверено тестами. Достаточно для двух взрослых + ребёнок</p>
+      </li>
+      <li class="pluses__item">
+        <p class="pluses__item-name">Подходит ко всем типам гамаков</p>
+        <p class="pluses__item-description">Универсальная система крепления: деревья, балки, стойки</p>
+      </li>
+      <li class="pluses__item">
+        <p class="pluses__item-name">Не боится воды и солнца</p>
+        <p class="pluses__item-description">УФ-стойкий полиэстер, не гниёт и не вытягивается</p>
+      </li>
+    </ul>
+  </div>
+</section> <section class="catalogHome">
+	<div class="container">
+		<h2 class="catalogHome__title">Каталог</h2>
+		<ul class="catalogHome__tabs">
+			<li class="catalogHome__tab active">Гамаковый шнур</li>
+			<li class="catalogHome__tab">Кольца</li>
+		</ul>
+		<div class="swiper catalog-home">
+			<div class="swiper-wrapper"><div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> </div>
+			<div class="swiper-button-next">
+				<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path
+						fill-rule="evenodd"
+						clip-rule="evenodd"
+						d="M19.5833 35.4166C28.0966 35.4166 35 28.515 35 20C35 11.4866 28.0966 4.5833 19.5833 4.5833C11.07 4.58329 4.16663 11.4866 4.16663 20C4.16663 28.515 11.07 35.4166 19.5833 35.4166Z"
+						fill="white" />
+					<path d="M17.5957 25.7854L23.4057 20.0004L17.5957 14.2154" stroke="#D75C61" stroke-width="1.5" stroke-linecap="round" />
+				</svg>
+			</div>
+			<div class="swiper-button-prev">
+				<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path
+						fill-rule="evenodd"
+						clip-rule="evenodd"
+						d="M20.4167 4.58337C11.9033 4.58337 5.00001 11.485 5.00001 20C5.00001 28.5134 11.9033 35.4167 20.4167 35.4167C28.93 35.4167 35.8333 28.5134 35.8333 20C35.8333 11.485 28.93 4.58337 20.4167 4.58337Z"
+						fill="white" />
+					<path d="M22.4043 14.2146L16.5943 19.9996L22.4043 25.7846" stroke="#D75C61" stroke-width="1.5" stroke-linecap="round" />
+				</svg>
+			</div>
+			<div class="custom-pagination">
+				<button class="custom-bullet" data-index="0"></button>
+				<button class="custom-bullet" data-index="1"></button>
+				<button class="custom-bullet" data-index="2"></button>
+				<button class="custom-bullet" data-index="3"></button>
+			</div>
+		</div>
+		<div class="swiper catalog-home1">
+			<div class="swiper-wrapper"><div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> <div class="card swiper-slide">
+  <img src="../../assets/images/card-image.png" alt="" class="card__image">
+  <p class="card__name">Наименование ткани и размер самое ткани</p>
+  <p class="card__price">от 4.500 руб <span>за 100м</span></p>
+  <div class="card__buttons">
+    <button class="card__btn-more">Подробнее</button>
+    <button class="card__btn-basket">
+      <svg width="19" height="19">
+        <use xlink:href="assets/svg/sprite.svg#icon-basket"></use>
+      </svg>
+    </button>
+  </div>
+  <p class="card__availability">В наличии</p>
+</div> </div>
+			<div class="swiper-button-next">
+				<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path
+						fill-rule="evenodd"
+						clip-rule="evenodd"
+						d="M19.5833 35.4166C28.0966 35.4166 35 28.515 35 20C35 11.4866 28.0966 4.5833 19.5833 4.5833C11.07 4.58329 4.16663 11.4866 4.16663 20C4.16663 28.515 11.07 35.4166 19.5833 35.4166Z"
+						fill="white" />
+					<path d="M17.5957 25.7854L23.4057 20.0004L17.5957 14.2154" stroke="#D75C61" stroke-width="1.5" stroke-linecap="round" />
+				</svg>
+			</div>
+			<div class="swiper-button-prev">
+				<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<path
+						fill-rule="evenodd"
+						clip-rule="evenodd"
+						d="M20.4167 4.58337C11.9033 4.58337 5.00001 11.485 5.00001 20C5.00001 28.5134 11.9033 35.4167 20.4167 35.4167C28.93 35.4167 35.8333 28.5134 35.8333 20C35.8333 11.485 28.93 4.58337 20.4167 4.58337Z"
+						fill="white" />
+					<path d="M22.4043 14.2146L16.5943 19.9996L22.4043 25.7846" stroke="#D75C61" stroke-width="1.5" stroke-linecap="round" />
+				</svg>
+			</div>
+			<div class="custom-pagination">
+				<button class="custom-bullet" data-index="0"></button>
+				<button class="custom-bullet" data-index="1"></button>
+				<button class="custom-bullet" data-index="2"></button>
+				<button class="custom-bullet" data-index="3"></button>
+			</div>
+		</div>
+		<div class="btn-container">
+			<button class="catalogHome__btn">Перейти в каталог</button>
+		</div>
+	</div>
+</section>
+ <section class="examples">
+	<div class="container">
+		<h2 class="examples__title">Примеры использования</h2>
+		<div class="swiper examples-swiper">
+			<ul class="swiper-wrapper example__list">
+				<li class="swiper-slide example__item">
+					<img src="../assets/images/card-image.png" alt="" class="example__item-image" />
+					<p class="example__item-name">Мини комфорт</p>
+				</li>
+				<li class="swiper-slide example__item">
+					<img src="../assets/images/card-image.png" alt="" class="example__item-image" />
+					<p class="example__item-name">Мини комфорт</p>
+				</li>
+				<li class="swiper-slide example__item">
+					<img src="../assets/images/card-image.png" alt="" class="example__item-image" />
+					<p class="example__item-name">Мини комфорт</p>
+				</li>
+				<li class="swiper-slide example__item">
+					<img src="../assets/images/card-image.png" alt="" class="example__item-image" />
+					<p class="example__item-name">Мини комфорт</p>
+				</li>
+				<li class="swiper-slide example__item">
+					<img src="../assets/images/card-image.png" alt="" class="example__item-image" />
+					<p class="example__item-name">Мини комфорт</p>
+				</li>
+				<li class="swiper-slide example__item">
+					<img src="../assets/images/card-image.png" alt="" class="example__item-image" />
+					<p class="example__item-name">Мини комфорт</p>
+				</li>
+				<li class="swiper-slide example__item">
+					<img src="../assets/images/card-image.png" alt="" class="example__item-image" />
+					<p class="example__item-name">Мини комфорт</p>
+				</li>
+				<li class="swiper-slide example__item">
+					<img src="../assets/images/card-image.png" alt="" class="example__item-image" />
+					<p class="example__item-name">Мини комфорт</p>
+				</li>
+			</ul>
+			<div class="swiper-button-next">
+				<svg width="40" height="40">
+					<use xlink:href="assets/svg/sprite.svg#icon-arrow-right"></use>
+				</svg>
+			</div>
+			<div class="swiper-button-prev">
+				<svg width="40" height="40">
+					<use xlink:href="assets/svg/sprite.svg#icon-arrow-left"></use>
+				</svg>
+			</div>
+			<div class="custom-pagination">
+				<button class="custom-bullet" data-index="0"></button>
+				<button class="custom-bullet" data-index="1"></button>
+				<button class="custom-bullet" data-index="2"></button>
+				<button class="custom-bullet" data-index="3"></button>
+			</div>
+		</div>
+	</div>
+</section>
+ <section class="reviews">
+	<div class="container">
+		<h2 class="reviews__title">О нас говорят</h2>
+		<div class="swiper rewiews_slider">
+			<div class="swiper-wrapper reviews__cards"><div class="review__card swiper-slide">
+	<div class="review__card-top">
+		<div class="review__card-top-clientInfo">
+			<img src="../../assets/images/avatar.jpg" alt="" class="review__card-top-clientInfo-avatar" />
+			<div class="review__card-top-clientInfo-info">
+				<p class="review__card-top-clientInfo-date">1 января 2025</p>
+				<p class="review__card-top-clientInfo-name">Елена Кузьмина</p>
+			</div>
+		</div>
+		<div class="review__card-top-ratting">
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+		</div>
+	</div>
+	<p class="review__card-text">«Боялся, что не справлюсь с установкой. Повесил за 2 минуты. Шнур реально крепкий — нас двое, общий вес под 180 кг. Рекомендую!»</p>
+</div>
+ <div class="review__card swiper-slide">
+	<div class="review__card-top">
+		<div class="review__card-top-clientInfo">
+			<img src="../../assets/images/avatar.jpg" alt="" class="review__card-top-clientInfo-avatar" />
+			<div class="review__card-top-clientInfo-info">
+				<p class="review__card-top-clientInfo-date">1 января 2025</p>
+				<p class="review__card-top-clientInfo-name">Елена Кузьмина</p>
+			</div>
+		</div>
+		<div class="review__card-top-ratting">
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+		</div>
+	</div>
+	<p class="review__card-text">«Боялся, что не справлюсь с установкой. Повесил за 2 минуты. Шнур реально крепкий — нас двое, общий вес под 180 кг. Рекомендую!»</p>
+</div>
+ <div class="review__card swiper-slide">
+	<div class="review__card-top">
+		<div class="review__card-top-clientInfo">
+			<img src="../../assets/images/avatar.jpg" alt="" class="review__card-top-clientInfo-avatar" />
+			<div class="review__card-top-clientInfo-info">
+				<p class="review__card-top-clientInfo-date">1 января 2025</p>
+				<p class="review__card-top-clientInfo-name">Елена Кузьмина</p>
+			</div>
+		</div>
+		<div class="review__card-top-ratting">
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+		</div>
+	</div>
+	<p class="review__card-text">«Боялся, что не справлюсь с установкой. Повесил за 2 минуты. Шнур реально крепкий — нас двое, общий вес под 180 кг. Рекомендую!»</p>
+</div>
+ <div class="review__card swiper-slide">
+	<div class="review__card-top">
+		<div class="review__card-top-clientInfo">
+			<img src="../../assets/images/avatar.jpg" alt="" class="review__card-top-clientInfo-avatar" />
+			<div class="review__card-top-clientInfo-info">
+				<p class="review__card-top-clientInfo-date">1 января 2025</p>
+				<p class="review__card-top-clientInfo-name">Елена Кузьмина</p>
+			</div>
+		</div>
+		<div class="review__card-top-ratting">
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+		</div>
+	</div>
+	<p class="review__card-text">«Боялся, что не справлюсь с установкой. Повесил за 2 минуты. Шнур реально крепкий — нас двое, общий вес под 180 кг. Рекомендую!»</p>
+</div>
+ <div class="review__card swiper-slide">
+	<div class="review__card-top">
+		<div class="review__card-top-clientInfo">
+			<img src="../../assets/images/avatar.jpg" alt="" class="review__card-top-clientInfo-avatar" />
+			<div class="review__card-top-clientInfo-info">
+				<p class="review__card-top-clientInfo-date">1 января 2025</p>
+				<p class="review__card-top-clientInfo-name">Елена Кузьмина</p>
+			</div>
+		</div>
+		<div class="review__card-top-ratting">
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+		</div>
+	</div>
+	<p class="review__card-text">«Боялся, что не справлюсь с установкой. Повесил за 2 минуты. Шнур реально крепкий — нас двое, общий вес под 180 кг. Рекомендую!»</p>
+</div>
+ <div class="review__card swiper-slide">
+	<div class="review__card-top">
+		<div class="review__card-top-clientInfo">
+			<img src="../../assets/images/avatar.jpg" alt="" class="review__card-top-clientInfo-avatar" />
+			<div class="review__card-top-clientInfo-info">
+				<p class="review__card-top-clientInfo-date">1 января 2025</p>
+				<p class="review__card-top-clientInfo-name">Елена Кузьмина</p>
+			</div>
+		</div>
+		<div class="review__card-top-ratting">
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+		</div>
+	</div>
+	<p class="review__card-text">«Боялся, что не справлюсь с установкой. Повесил за 2 минуты. Шнур реально крепкий — нас двое, общий вес под 180 кг. Рекомендую!»</p>
+</div>
+ <div class="review__card swiper-slide">
+	<div class="review__card-top">
+		<div class="review__card-top-clientInfo">
+			<img src="../../assets/images/avatar.jpg" alt="" class="review__card-top-clientInfo-avatar" />
+			<div class="review__card-top-clientInfo-info">
+				<p class="review__card-top-clientInfo-date">1 января 2025</p>
+				<p class="review__card-top-clientInfo-name">Елена Кузьмина</p>
+			</div>
+		</div>
+		<div class="review__card-top-ratting">
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+			<svg width="15" height="15">
+				<use xlink:href="assets/svg/sprite.svg#icon-star"></use>
+			</svg>
+		</div>
+	</div>
+	<p class="review__card-text">«Боялся, что не справлюсь с установкой. Повесил за 2 минуты. Шнур реально крепкий — нас двое, общий вес под 180 кг. Рекомендую!»</p>
+</div>
+</div>
+			<div class="swiper-button-next">
+				<svg width="40" height="40">
+					<use xlink:href="assets/svg/sprite.svg#icon-arrow-right"></use>
+				</svg>
+			</div>
+			<div class="swiper-button-prev">
+				<svg width="40" height="40">
+					<use xlink:href="assets/svg/sprite.svg#icon-arrow-left"></use>
+				</svg>
+			</div>
+			<div class="swiper-pagination"></div>
+		</div>
+		<div class="btn-container">
+			<button class="reviews__btn">Перейти к отзывам</button>
+		</div>
+	</div>
+</section>
+ <section class="about">
+	<div class="container">
+		<h2 class="about__title">О производстве</h2>
+		<div class="about-wrapper">
+			<div class="about__content">
+				<p class="about__content-title">Производство шнуров, которым доверяют мастера и дизайнеры по всей России</p>
+				<p class="about__content-text">
+					Меня зовут Ольга, и я — основатель и производитель специализированного шнура для гамаков, подвесных кресел, макраме, шатров, пуфов и интерьерной мебели. Мы выпускаем шнур, который
+					выдерживает не только вес, но и доверие. <br /><br />
+					Моё производство создано для тех, кто не готов мириться с компромиссами в качестве. <br />
+					Я знаю, что шнур — это не просто расходник. Это основа, от которой зависит надежность, красота и долговечность готового изделия. <br /><br />
+					Каждая партия проходит строгий контроль<br />
+					Четкая геометрия, стабильная прочность и чистый цвет<br />
+					Поддержка на всех этапах — от подбора до отгрузки<br /><br />
+					Мы работаем с частными мастерами, интерьерными студиями, йога-пространствами и производствами мебели. И всегда остаёмся на связи: посоветовать, рассчитать, подсказать, как лучше.
+				</p>
+
+				<p class="about__content-title">
+					Расскажите о вашем проекте<br />
+					и мы подберем идеальный шнур
+				</p>
+				<form action="" class="about__content-form">
+					<input type="text" class="about__content-form-name" placeholder="Имя" />
+					<input type="text" class="about__content-form-phone" />
+					<textarea class="about__content-form-textarea" placeholder="Нужен шнур для кресла-кокона на веранду, цвет .." name="" id=""></textarea>
+					<button class="about__content-btn">Подобрать решение</button>
+				</form>
+				<p class="about__content-subForm">Нажимая кнопку “Подобрать решение” я соглашаюсь с политикой обработки персональных данных</p>
+			</div>
+			<img src="../../assets/images/about.jpg" alt="" class="about__image" />
+		</div>
+	</div>
+</section>
+ <section class="faq">
+	<div class="container">
+		<h2 class="faq__title">Вопросы и ответы</h2>
+		<ul class="faq__list">
+			<li class="faq__item active">
+				<p class="faq__item-question">Подойдёт ли ваш шнур к моему изделию?</p>
+				<p class="faq__item-answer">Да. Шнур универсален — подойдёт ко всем стандартным подвесным гамаком, креслам, йога-гамакам и даже для макраме-проектов</p>
+			</li>
+			<li class="faq__item">
+				<p class="faq__item-question">Сколько выдерживает комплект?</p>
+				<p class="faq__item-answer">Да. Шнур универсален — подойдёт ко всем стандартным подвесным гамаком, креслам, йога-гамакам и даже для макраме-проектов</p>
+			</li>
+			<li class="faq__item">
+				<p class="faq__item-question">Что если шнур порвётся?</p>
+				<p class="faq__item-answer">Да. Шнур универсален — подойдёт ко всем стандартным подвесным гамаком, креслам, йога-гамакам и даже для макраме-проектов</p>
+			</li>
+			<li class="faq__item">
+				<p class="faq__item-question">Можно ли использовать на улице круглый год?</p>
+				<p class="faq__item-answer">Да. Шнур универсален — подойдёт ко всем стандартным подвесным гамаком, креслам, йога-гамакам и даже для макраме-проектов</p>
+			</li>
+		</ul>
+	</div>
+</section> <section class="calc">
+	<div class="container">
+		<h1 class="calc__title">Гамаковый шнур с доставкой по России</h1>
+		<p class="calc__subtitle">Рассчитайте стоимость гамакового шнура от 100 м за 2 минуты</p>
+		<form class="calc__form">
+			<div class="calc__form-wrapper">
+				<div class="calc__form-range-block">
+					<div class="calc__form-range">
+						<label for="" class="calc__form-range-label">Сколько нужно гамакового шнура</label>
+						<input id="ropeRange1" min="100" max="100000" type="range" class="calc__form-range-input">
+					</div>
+					<p class="calc__form-distance">Вы выбрали: <span>100 м</span> / 100,000 м</p>
+				</div>
+				<div class="calc__form-color-wrapper">
+					<select name="" id="" class="calc__form-color">
+						<option selected hidden disabled value="">Выбрать цвет</option>
+						<option value="">Красный</option>
+						<option value="">Желтый</option>
+						<option value="">Синий</option>
+						<option value="">Белый</option>
+					</select>
+				</div>
+			</div>
+			<button class="calc__form-btn">Получить расчет стоимости</button>
+		</div>
+	</form>
+</section>
+ 
+ <dialog class="calc-popUp popUp">
+	<div class="popUp-wrapper">
+		<svg class="cross" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path d="M6 6C10.6863 10.6863 13.3137 13.3137 18 18M6 18C10.6863 13.3137 13.3137 10.6863 18 6" stroke="#161618" stroke-linecap="round" />
+		</svg>
+		<p class="popUp__title">Укажите, куда отправить расчет</p>
+		<p class="popUp__subtitle">Наш специалист пришлет точную стоимость и свяжется с вами для уточнения деталей</p>
+		<form action="" class="popUp__form">
+			<input type="text" class="popUp__form-input" />
+			<input type="text" class="popUp__form-input" />
+			<p class="popUp__form-text">Способ связи:</p>
+			<ul class="popUp__form-socials">
+				<li class="popUp__form-social">
+					<input type="checkbox" class="popUp__form-social-input" id="Telegram" value=".Lexus" />
+					<label for="Telegram" class="popUp__form-social-label">Telegram</label>
+				</li>
+				<li class="popUp__form-social">
+					<input type="checkbox" class="popUp__form-social-input" id="WhatsApp" value=".Lexus" />
+					<label for="WhatsApp" class="popUp__form-social-label">WhatsApp</label>
+				</li>
+			</ul>
+			<button class="popUp__form-btn endBtn">Получить расчет стоимости</button>
+			<p class="popUp__form-subtext">Нажимая кнопку “Заказать звонок” я соглашаюсь с политикой обработки персональных данных</p>
+			<input type="hidden" name="distance">
+			<input type="hidden" name="color">
+		</form>
+	</div>
+</dialog>
+<dialog class="popUp-thank popUp">
+	<div class="popUp-wrapper">
+		<svg class="cross" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path d="M6 6C10.6863 10.6863 13.3137 13.3137 18 18M6 18C10.6863 13.3137 13.3137 10.6863 18 6" stroke="#161618" stroke-linecap="round" />
+		</svg>
+		<p class="popUp__title">Спасибо за обращение!</p>
+		<p class="popUp__subtitle">Перезвоним в течении 15 минут</p>
+		<button class="popUp__form-btn">На главную</button>
+	</div>
+</dialog>
+<dialog class="question-popUp popUp">
+	<div class="popUp-wrapper">
+		<svg class="cross" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path d="M6 6C10.6863 10.6863 13.3137 13.3137 18 18M6 18C10.6863 13.3137 13.3137 10.6863 18 6" stroke="#161618" stroke-linecap="round" />
+		</svg>
+		<p class="popUp__title">Задайте вопрос, ответим в течении 15 минут</p>
+		<form class="popUp__form">
+			<input type="text" class="popUp__form-input" />
+			<input type="text" class="popUp__form-input" />
+			<textarea class="popUp__form-input" name="" id=""></textarea>
+			<button class="popUp__form-btn endBtn">Уточнить у менеджера</button>
+		</form>
+		<p class="popUp__form-subtext">Нажимая кнопку “Заказать звонок” я соглашаюсь с политикой обработки персональных данных</p>
+	</div>
+</dialog>
+  <footer class="footer">
+  <div class="container">
+    <div class="footer__logo">
+      <img src="../../assets/images/logo-footer.png" alt="" class="footer__logo-image">
+      <p class="footer__logo-subLogo">2025 © Все права защищены</p>
+    </div>
+    <ul class="footer__navList">
+      <li class="footer__navItem"><a href="">Главная</a></li>
+      <li class="footer__navItem"><a href="">Каталог</a></li>
+      <li class="footer__navItem"><a href="">Портфолио</a></li>
+      <li class="footer__navItem"><a href="">Отзывы</a></li>
+      <li class="footer__navItem"><a href="">О нас</a></li>
+      <li class="footer__navItem"><a href="">Политика конфиденциальности</a></li>
+    </ul>
+     <ul class="footer__contacts">
+      <li class="footer__contacts-item">
+        <a href="mailto:proshnyr@gmail.com" class="footer__contacts-link">proshnyr@gmail.com</a>
+        <p class="footer__contacts-text">электронная почта</p>
+      </li>
+      <li class="footer__contacts-item">
+        <a href="tel:+79189475320" class="footer__contacts-link">+7 (918)-947-53-20</a>
+        <p class="footer__contacts-text">рабочий номер</p>
+      </li>
+      <button class="footer__contacts-btn calcBtn">Получить расчет стоимости</button>
+      <svg width="40" height="40">
+        <use xlink:href="assets/svg/sprite.svg#icon-vk"></use>
+      </svg>
+    </ul>
+  </div>
+</footer>
+		<script src="assets/js/app.js"></script>
+	</body>
+</html>

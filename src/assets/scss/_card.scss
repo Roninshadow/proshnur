@@ -1,0 +1,61 @@
+@use 'variables' as *;
+
+.card {
+  min-width: 300px;
+  max-width: 300px;
+	position: relative;
+	text-align: left !important;
+	&__image {
+    border-radius: 10px;
+    margin-bottom: 15px;
+	}
+	&__name {
+    @include med-16;
+    margin-bottom: 15px;
+	}
+	&__price {
+    @include reg-14;
+    color: $gray;
+    margin-bottom: 20px;
+		span {
+      color: $black;
+		}
+	}
+	&__buttons {
+    display: flex;
+    gap: 10px;
+		align-items: center;
+		.card__btn-more {
+      @include main-btn;
+			
+			&:hover {
+			}
+			&:active {
+			}
+			&:focus {
+			}
+		}
+		.card__btn-basket {
+      @include main-btn;
+			padding: 13px 15px;
+			svg {
+			}
+			&:hover {
+			}
+			&:active {
+			}
+			&:focus {
+			}
+		}
+	}
+	&__availability {
+		position: absolute;
+		top: 15px;
+		right: 15px;
+		@include reg-14;
+		padding: 3px 5px;
+		color: $white;
+		background: $main;
+		font-size: 12px;
+	}
+}

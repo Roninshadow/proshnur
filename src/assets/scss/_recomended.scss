@@ -1,0 +1,39 @@
+@use 'variables' as *;
+
+.recomended {
+  padding: 70px 0;
+	.container {
+		.recomended__title {
+      margin-bottom: 50px;
+      @include h2;
+		}
+		.swiper {
+      overflow: hidden;
+      position: relative;
+			.swiper-list {
+        display: flex;
+        gap: 20px;
+			}
+			.swiper-button-next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        right: 0;
+			}
+			.swiper-button-prev {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        left: 0;
+			}
+			svg {
+				use {
+				}
+			}
+			svg {
+				use {
+				}
+			}
+		}
+	}
+}

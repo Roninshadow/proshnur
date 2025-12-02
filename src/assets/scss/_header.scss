@@ -1,0 +1,163 @@
+@use 'variables' as *;
+
+.header {
+	padding: 15px 0;
+	background: $white;
+	border-bottom: 1px solid $gray-line;
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	z-index: 100;
+	.container {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		.header__logo {
+		}
+		.header__navList {
+			display: flex;
+			align-items: center;
+			gap: 20px;
+			@media (max-width: 1280px) {
+				display: none;
+			}
+
+			.header__navItem {
+				&:nth-child(2) {
+					padding: 8px 20px;
+					background: $bg;
+				}
+			}
+			a {
+				@include reg-16;
+
+				&:hover {
+				}
+				&:active {
+				}
+				&:focus {
+				}
+			}
+		}
+		.header__contacts {
+			display: flex;
+			gap: 12px;
+			@media (max-width: 1280px) {
+				display: none;
+			}
+			.header__contacts-item {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				.header__contacts-link {
+					@include robo-16;
+					&:hover {
+					}
+					&:active {
+					}
+					&:focus {
+					}
+				}
+				.header__contacts-text {
+					color: $gray3;
+					@include reg-14;
+				}
+			}
+		}
+		.header__buttons {
+			display: flex;
+			gap: 34px;
+			align-items: center;
+			.header__contacts-btn {
+				@include main-btn;
+				@media (max-width: 480px) {
+					padding: 10px 8px;
+				}
+				.desktop {
+					@media (max-width: 480px) {
+						display: none;
+					}
+				}
+			}
+			.burger-btn {
+				display: none;
+				cursor: pointer;
+				@media (max-width: 1280px) {
+					display: block;
+				}
+			}
+		}
+	}
+
+	.burger {
+		border: none;
+		background: $white;
+		position: fixed;
+		top: 83px;
+		left: 0;
+		right: 0;
+		max-width: none;
+		width: 100%;
+		padding: 50px 20px;
+		z-index: 10;
+		&::backdrop {
+			background: none;
+		}
+		@media (max-width: 480px) {
+			top: 76px;
+		}
+		.burger-wrapper {
+			display: flex;
+			flex-direction: column;
+			gap: 50px;
+			position: relative;
+		}
+		.cross {
+			position: absolute;
+			top: 0;
+			right: 0;
+		}
+		.burger_nav {
+			display: flex;
+			flex-direction: column;
+			gap: 20px;
+			align-items: start;
+			.burger__navItem {
+				@include reg-16;
+				&:nth-child(2) {
+					padding: 8px 20px;
+					background: $bg;
+					border-radius: 4px;
+				}
+			}
+		}
+		&__contacts {
+			display: flex;
+			flex-direction: column;
+			gap: 10px;
+			.burger__contacts-item {
+				display: flex;
+				flex-direction: column;
+				align-items: flex-start;
+				width: max-content;
+				.burger__contacts-link {
+					text-align: left;
+					@include robo-16;
+				}
+
+				.burger__contacts-text {
+					width: 100%;
+					text-align: center;
+					@include reg-14;
+					color: $gray3;
+				}
+			}
+		}
+		svg {
+			cursor: pointer;
+			use {
+			}
+		}
+	}
+}
